@@ -1,5 +1,12 @@
 const projects = [
   {
+    title: 'Folio',
+    image: 'assets/folio.png',
+    description:
+      'A local-first Markdown notes app for macOS that opens any folder as a workspace. Built with Electron, React, and CodeMirror, it edits plain .md files in place and adds live preview, Mermaid diagrams, KaTeX math, Vim keybindings, and no accounts or sync.',
+    link: 'https://github.com/LiamMcCausland/Folio',
+  },
+  {
     title: 'Automata Builder',
     image: 'assets/image.png',
     description:
